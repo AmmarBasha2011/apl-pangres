@@ -1,20 +1,20 @@
 {
-  "name": "pangres",
-  "package": "pangres",
-  "version": "1.0.0",
-  "title": "مكتبة pangres — مكتبة pangres للغة APL للغة APL",
-  "description": "مكتبة pangres للغة APL. كلمات عربية للغة APL تلف حزمة pangres.",
-  "entry": "pangres_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pangres"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pangres"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pangres"
+ "name": "pangres",
+ "package": "pangres",
+ "version": "1.0.0",
+ "title": "مكتبة pangres للغة APL",
+ "description": "مكتبة pangres للغة APL. كلمات عربية للغة APL تلف حزمة pangres.",
+ "entry": "pangres_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pangres"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pangres"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pangres"
 }
