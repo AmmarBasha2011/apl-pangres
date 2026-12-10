@@ -3,7 +3,7 @@
  "package": "pangres",
  "version": "1.0.0",
  "title": "مكتبة pangres للغة APL",
- "description": "مكتبة pangres للغة APL. كلمات عربية للغة APL تلف حزمة pangres.",
+ "description": "إدراج بيانات pandas وتحديثها في Postgres بأسماء عربية: المعاملات والرفع الدفعي.",
  "entry": "pangres_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
